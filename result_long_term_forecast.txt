@@ -1,0 +1,12 @@
+test_iTransformer_custom_M_ft60_sl30_ll12_pl512_dm8_nh2_el1_dl2048_df1_fctimeF_ebTrue_dttest_projection_0  
+mse:nan, mae:nan
+
+UNZ_60_12_iTransformer_custom_M_ft60_sl30_ll12_pl512_dm8_nh2_el1_dl2048_df1_fctimeF_ebTrue_dttest_projection_0  
+mse:0.13179153203964233, mae:0.1391264647245407
+
+UNZ_GHI_60_12_iTransformer_custom_S_ft60_sl30_ll12_pl512_dm8_nh2_el1_dl2048_df1_fctimeF_ebTrue_dttest_projection_0  
+mse:0.06117471307516098, mae:0.09550321102142334
+
+UNZ_20F_60_12_iTransformer_custom_M_ft60_sl30_ll12_pl512_dm8_nh2_el1_dl2048_df1_fctimeF_ebTrue_dttest_projection_0  
+mse:0.13175739347934723, mae:0.1391191929578781
+
